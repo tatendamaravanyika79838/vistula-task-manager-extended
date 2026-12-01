@@ -1,0 +1,140 @@
+/* General page styling */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8;
+    margin: 0;
+    color: #1f2937;
+}
+
+/* Header */
+header {
+    background-color: #1e3a5f;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+header h1 {
+    margin: 0;
+}
+
+header a {
+    display: inline-block;
+    background-color: white;
+    color: #1e3a5f;
+    padding: 10px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Main content */
+main {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+/* Section cards */
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+    margin-top: 0;
+    color: #1e3a5f;
+}
+
+/* Form elements */
+input, textarea, select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+textarea {
+    min-height: 80px;
+    resize: vertical;
+}
+
+/* Buttons */
+button {
+    background-color: #15803d;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    margin: 4px;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+/* Task cards */
+.task {
+    background-color: #f8fafc;
+    border-left: 5px solid #1e3a5f;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+}
+
+.task.completed {
+    border-left-color: #15803d;
+    background-color: #ecfdf5;
+}
+
+.task.completed h3 {
+    text-decoration: line-through;
+}
+
+.category {
+    color: #475569;
+    font-weight: bold;
+}
+
+.edit-btn {
+    background-color: #2563eb;
+}
+
+.delete-btn {
+    background-color: #dc2626;
+}
+
+#cancel-edit {
+    background-color: #64748b;
+}
+
+#message {
+    font-weight: bold;
+}
+
+/* Mobile responsive design */
+@media (max-width: 600px) {
+    main {
+        padding: 0 10px;
+    }
+
+    section {
+        padding: 15px;
+    }
+
+    button {
+        width: 100%;
+        margin: 4px 0;
+    }
+}

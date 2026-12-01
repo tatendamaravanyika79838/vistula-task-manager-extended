@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vistula Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Vistula Task Manager</h1>
+        <p>Organize your tasks and track your progress</p>
+        <a href="statistics.html">View Statistics</a>
+    </header>
+
+    <main>
+
+        <!-- Create a category -->
+        <section>
+            <h2>Add Category</h2>
+            <form id="category-form">
+                <input type="text" id="category-name"
+                       placeholder="Category name" required>
+                <button type="submit">Add Category</button>
+            </form>
+        </section>
+
+        <!-- Create or edit a task -->
+        <section>
+            <h2>Add Task</h2>
+
+            <form id="task-form">
+                <input type="hidden" id="task-id">
+
+                <input type="text" id="task-title"
+                       placeholder="Task title" required>
+
+                <textarea id="task-description"
+                          placeholder="Task description"></textarea>
+
+                <select id="task-category" required>
+                    <option value="">Select category</option>
+                </select>
+
+                <button type="submit" id="save-task">
+                    Add Task
+                </button>
+
+                <button type="button" id="cancel-edit" hidden>
+                    Cancel Edit
+                </button>
+            </form>
+        </section>
+
+        <!-- Filter tasks -->
+        <section>
+            <h2>Filter Tasks</h2>
+
+            <select id="filter-category">
+                <option value="">All Categories</option>
+            </select>
+
+            <select id="filter-status">
+                <option value="">All Tasks</option>
+                <option value="true">Completed</option>
+                <option value="false">Incomplete</option>
+            </select>
+        </section>
+
+        <!-- Display tasks -->
+        <section>
+            <h2>My Tasks</h2>
+            <p id="message" role="status"></p>
+            <div id="task-list"></div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
