@@ -83,8 +83,8 @@ The application uses a public Supabase publishable key. No secret keys or databa
 
 The statistics page and Pull Request contributions are pending.
 
-- Partner's Pull Request: Pending
-- My Pull Request in partner's repository: Pending
+- Partner's Pull Request: done
+- My Pull Request in partner's repository: done
 
 ## Deployment
 
