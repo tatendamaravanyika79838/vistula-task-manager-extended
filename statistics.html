@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Statistics</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Task Statistics</h1>
+        <p>Track your productivity and progress</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>Task Overview</h2>
+
+            <div class="statistics-container">
+                <div class="stat-card">
+                    <h3>Total Tasks</h3>
+                    <p id="totalTasks">0</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Completed Tasks</h3>
+                    <p id="completedTasks">0</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Incomplete Tasks</h3>
+                    <p id="incompleteTasks">0</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Completion Percentage</h3>
+                    <p id="completionPercentage">0%</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Tasks by Category</h2>
+            <div id="categoryStatistics">
+                Loading category statistics...
+            </div>
+        </section>
+
+        <section>
+            <p>Implemented by Student ID: <strong>79754</strong></p>
+            <button id="refreshStatistics">Refresh Statistics</button>
+            <p id="statisticsMessage"></p>
+        </section>
+
+        <p><a href="index.html">Back to Task Manager</a></p>
+    </main>
+
+    <script src="statistics.js"></script>
+</body>
+</html>
